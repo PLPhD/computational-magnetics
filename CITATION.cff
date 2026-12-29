@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite the archived software release and the corresponding input dataset separately."
+title: "Computational Magnetics"
+type: software
+authors:
+  - family-names: "Lasek"
+    given-names: "Paweł"
+    affiliation: "Silesian University of Technology"
+abstract: "Reproducible nonlinear finite-element modelling of magnetic components with Python, FEniCSx, Gmsh and PETSc."
+license: MIT
+keywords:
+  - computational magnetics
+  - finite element method
+  - nonlinear magnetostatics
+  - FEniCSx
+  - reproducible research
+references:
+  - type: dataset
+    title: "Input datasets for nonlinear finite-element modelling of an E65/32/27 ferrite inductor"
+    authors:
+      - family-names: "Lasek"
+        given-names: "Paweł"
+        affiliation: "Silesian University of Technology"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25751970"
+    url: "https://doi.org/10.5281/zenodo.25751970"
