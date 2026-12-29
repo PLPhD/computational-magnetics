@@ -1,1 +1,25 @@
-
+# Suggested environment for the notebook; not an exact historical lockfile.
+name: magnetics-fem
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - fenics-dolfinx=0.8.*
+  - mpi4py
+  - petsc4py
+  - petsc
+  - mumps-mpi
+  - gmsh
+  - adios2
+  - numpy
+  - scipy>=1.12
+  - pandas
+  - matplotlib
+  - tqdm
+  - meshio
+  - h5py
+  - jax
+  - jaxlib
+  - ipykernel
+  - jupyterlab
